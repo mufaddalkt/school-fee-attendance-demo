@@ -3,7 +3,7 @@
 A small web app for the two things a school office does every day: **collecting fees** and **taking attendance**.
 It is a demo built from scratch with **made-up students and amounts**. No real school data is used anywhere in this repository.
 
-**Live demo:** see the link in the repository description.
+**Live demo:** [school-fee-attendance-demo.vercel.app](https://school-fee-attendance-demo.vercel.app)
 
 ## Why it works the way it does
 
